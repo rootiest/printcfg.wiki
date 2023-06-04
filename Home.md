@@ -79,6 +79,8 @@
 
 This set of macros is a full suite of features for Klipper.
 
+Note that this does not replace your Klipper config, it simply enhances it.
+
 It requires a fair bit of configuration, but everything can be configured by setting the values of variables in the [user_profile.cfg](profiles/default.cfg) file.
 
 You can also change any of these settings at runtime using `SET_GCODE_VARIABLE` commands.
@@ -123,7 +125,7 @@ This tells Klipper to include the printcfg config file. The other files will be 
 
 The following line will be added to your `moonraker.conf` file:
 
-    [include printcfg/moonraker-printcfg.conf]
+    [include moonraker-printcfg.conf]
 
 This adds some moonraker configuration, specifically the `update_manager` for printcfg updates.
 
