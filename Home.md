@@ -24,7 +24,7 @@
 #####################################
 -->
 
-![header](https://github.com/rootiest/printcfg/blob/master/docs/pretty_header.png?raw=true)
+![header](resources/pretty_header.png)
 
 # PrintCFG Klipper Suite
 
