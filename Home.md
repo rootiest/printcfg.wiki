@@ -17,16 +17,9 @@
  along with printcfg.  If not, see <http://www.gnu.org/licenses/>.
 -->
 
-<!--
-#####################################
-##      Printcfg Documentation     ##
-##      Version 4.0.0 2023-6-1     ##
-#####################################
--->
+# PrintCFG Klipper Suite
 
 ![header](resources/pretty_header.png)
-
-# PrintCFG Klipper Suite
 
 - [PrintCFG Klipper Suite](#printcfg-klipper-suite)
   - [!!! WARNING: THIS IS STILL A WORK IN PROGRESS !!!](#-warning-this-is-still-a-work-in-progress-)
