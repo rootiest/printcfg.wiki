@@ -19,6 +19,8 @@
 
 # PrintCFG Klipper Suite
 
+[![GitHub Super-Linter](https://github.com/rootiest/printcfg/workflows/Lint%20Code%20Base/badge.svg)](https://github.com/marketplace/actions/super-linter)
+
 ![header](resources/pretty_header.png)
 
 - [PrintCFG Klipper Suite](#printcfg-klipper-suite)
