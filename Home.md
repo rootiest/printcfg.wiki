@@ -22,7 +22,7 @@
 ![header](resources/pretty_header.png)
 
 - [PrintCFG Klipper Suite](#printcfg-klipper-suite)
-  - [!!! WARNING: THIS IS STILL A WORK IN PROGRESS !!!](#-warning-this-is-still-a-work-in-progress-)
+  - [!!! WARNING: THIS IS STILL A WORK IN PROGRESS](#-warning-this-is-still-a-work-in-progress)
   - [Overview](#overview)
   - [Installation](#installation)
     - [What the install script does](#what-the-install-script-does)
@@ -64,7 +64,7 @@
   - [Client Macro Variables](#client-macro-variables)
   - [Submitting A Profile](#submitting-a-profile)
 
-## !!! WARNING: THIS IS STILL A WORK IN PROGRESS !!!
+## !!! WARNING: THIS IS STILL A WORK IN PROGRESS
 
 > I am currently running this suite on my personal machine so I consider it to be ready for brave testers to play around with. Expect to encounter issues! But please tell me about them so I can fix them in a later revision!
 
